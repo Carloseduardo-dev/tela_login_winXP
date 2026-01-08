@@ -1,8 +1,8 @@
-# 🖥️ Sistema de Login - Estilo Windows XP
+# Sistema de Login - Estilo Windows XP
 
 Um sistema de login nostálgico desenvolvido em Python com interface gráfica que recria a experiência visual do Windows XP clássico.
 
-## 🎯 Características
+## Características
 
 - **Interface Nostálgica**: Design inspirado no Windows XP com cores e elementos autênticos
 - **Gradiente Dinâmico**: Barra superior com gradiente azul responsivo
@@ -10,31 +10,31 @@ Um sistema de login nostálgico desenvolvido em Python com interface gráfica qu
 - **Validação Segura**: Sistema de autenticação com campos protegidos
 - **Popups Modais**: Janelas de feedback centralizadas e responsivas
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - **Python 3.x**
 - **CustomTkinter** - Interface gráfica moderna
 - **Winsound** - Efeitos sonoros do sistema Windows
 
-## 📋 Funcionalidades
+## Funcionalidades
 
-✅ **Tela de Login Completa**
+**Tela de Login Completa**
 - Campos de usuário e senha estilizados
 - Placeholder text personalizado
 - Campo de senha com caracteres ocultos
 
-✅ **Sistema de Validação**
+**Sistema de Validação**
 - Autenticação em tempo real
 - Limpeza automática dos campos após sucesso
 - Mensagens de erro e sucesso
 - Atalho de login com tecla `Enter`
 
-✅ **Design Responsivo**
+**Design Responsivo**
 - Gradiente dinâmico que se adapta ao tamanho da janela
 - Interface fixa e não redimensionável
 - Centralização automática dos popups
 
-## 🚀 Como Executar
+## Como Executar
 
 ### Pré-requisitos
 ```bash
@@ -46,7 +46,7 @@ pip install customtkinter
 - **Usuário:** `admin`
 - **Senha:** `123`
 
-## 🔧 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 sistema_login_winXP/
@@ -56,7 +56,7 @@ sistema_login_winXP/
 └── screenshots/        # Capturas de tela
 ```
 
-## 💡 Possíveis Melhorias
+## Possíveis Melhorias
 
 - [ ] Integração com banco de dados
 - [ ] Sistema de cadastro de usuários
@@ -65,7 +65,7 @@ sistema_login_winXP/
 - [ ] Autenticação por arquivo/JSON
 - [ ] Validação de força de senha
 
-## 🤝 Contribuições
+## Contribuições
 
 Contribuições são bem-vindas! Sinta-se à vontade para:
 
@@ -75,7 +75,7 @@ Contribuições são bem-vindas! Sinta-se à vontade para:
 4. Push para a branch (`git push origin feature/nova-feature`)
 5. Abrir um Pull Request
 
-## 👨‍💻 Autor
+## Autor
 
 **[Carlos Eduardo S Ferreira]**
 - LinkedIn: [https://www.linkedin.com/in/carlos-eduardo-ferreira-132295200/]
